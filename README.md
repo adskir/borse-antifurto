@@ -1,12 +1,12 @@
-# Creazione Moderna — bozza nuovo sito
+# Bari Car Care — bozza sito servizi auto a Bari
 
-Bozza statica (HTML/CSS/JS, nessuna build) per Creazione Moderna di Antonio Ungaro, Bari:
-oscuramento vetri, PPF, wrapping, LED, car audio.
+Sito statico multipagina (nessuna build su Netlify): car detailing e servizi per l'auto a Bari e provincia.
+Nome «Bari Car Care» provvisorio, fino alla scelta del dominio.
 
-- `index.html` — pagina unica
-- `assets/` — stile, script, og.jpg
-- `fonts/` — font locali (Barlow Condensed, Manrope)
-- noindex finché è bozza (`netlify.toml`, `robots.txt`, meta)
+- Pagine generate da `tools/build.py` con i testi in `tools/content.py`:
+  `cd tools && python3 build.py` riscrive `index.html`, le cartelle dei servizi, `preventivo/`, `privacy/` e `sitemap.xml`.
+- `assets/` — stile, script, immagini, og.jpg · `fonts/` — font locali (Barlow Condensed, Manrope)
+- noindex finché è bozza (`netlify.toml`, `robots.txt`, meta; `NOINDEX` in build.py)
+- Testi tra [parentesi quadre] = da confermare.
 
-Testi tra [parentesi quadre] = da confermare con il cliente.
 Realizzato da ClickBari.
